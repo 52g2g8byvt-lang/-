@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>إياد أشرف فتيني | ملف الأعمال</title>
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;700;800&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #040911;
+    --card: #081424;
+    --inner: #0b1a2d;
+    --border: #14304f;
+    --cyan: #38bdf8;
+    --cyan-glow: rgba(56, 189, 248, 0.25);
+    --text: #f0f8ff;
+    --muted: #8faec9;
+    --font: 'Tajawal', sans-serif;
+    --mono: 'JetBrains Mono', monospace;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    background-color: var(--bg);
+    color: var(--text);
+    font-family: var(--font);
+    padding: 20px 14px;
+    display: flex;
+    justify-content: center;
+    direction: rtl;
+  }
+  .wrapper { width: 100%; max-width: 440px; display: flex; flex-direction: column; gap: 18px; }
+  .header { display: flex; justify-content: space-between; align-items: center; }
+  .name-row { display: flex; align-items: center; gap: 8px; }
+  .user-name { font-size: 1.35rem; font-weight: 800; color: #fff; }
+  .id-tag {
+    background: #091a2e;
+    border: 1px solid var(--cyan);
+    color: var(--cyan);
+    font-family: var(--mono);
+    font-size: 0.78rem;
+    padding: 2px 8px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px var(--cyan-glow);
+  }
+  .sub-title { font-size: 0.82rem; color: var(--cyan); margin-top: 4px; }
+  .sub-desc { font-size: 0.75rem; color: var(--muted); }
+  .logo-box {
+    width: 46px; height: 46px;
+    border-radius: 12px;
+    background: linear-gradient(145deg, #122c4b, #071526);
+    border: 1.5px solid var(--cyan);
+    display: flex; align-items: center; justify-content: center;
+    box-shadow: 0 0 12px var(--cyan-glow);
+  }
+  .logo-box svg { width: 24px; height: 24px; fill: var(--cyan); }
+  .chips { display: flex; flex-wrap: wrap; gap: 6px; }
+  .chip {
+    background: #0d2238;
+    border: 1px solid var(--border);
+    color: var(--text);
+    padding: 6px 12px;
+    border-radius: 10px;
+    font-size: 0.78rem;
+    font-weight: 700;
+    text-decoration: none;
+  }
+  .chip.active {
+    background: var(--cyan);
+    color: #030d1a;
+    border-color: var(--cyan);
+    box-shadow: 0 0 10px var(--cyan-glow);
+  }
+  .card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 16px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.4);
+  }
+  .tag { font-family: var(--mono); font-size: 0.7rem; color: var(--cyan); margin-bottom: 6px; }
+  .card-title { font-size: 1.25rem; font-weight: 800; color: #fff; margin-bottom: 10px; }
+  .role-pill {
+    display: inline-block;
+    background: #0c2642;
+    color: var(--cyan);
+    border: 1px solid rgba(56, 189, 248, 0.4);
+    padding: 3px 10px;
+    border-radius: 8px;
+    font-size: 0.75rem;
+    font-weight: 700;
+    margin-bottom: 12px;
+  }
+  .inner-box {
+    background: var(--inner);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 12px;
+    font-size: 0.82rem;
+    color: var(--muted);
+    line-height: 1.6;
+  }
+  .skills { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+  .skill-cell {
+    background: var(--inner);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 10px;
+    text-align: center;
+  }
+  .skill-cell b { display: block; color: var(--cyan); font-size: 0.82rem; margin-bottom: 3px; }
+  .skill-cell span { font-size: 0.7rem; color: var(--muted); }
+  .media-box {
+    background: #040b14;
+    border-radius: 10px;
+    border: 1px solid var(--border);
+    height: 130px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #486581;
+    font-size: 0.8rem;
+    margin: 8px 0;
+  }
+  .contact-btn {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: var(--inner);
+    border: 1px solid var(--border);
+    color: var(--text);
+    padding: 10px 14px;
+    border-radius: 10px;
+    text-decoration: none;
+    font-size: 0.82rem;
+    margin-bottom: 8px;
+  }
+  .contact-btn span { color: var(--cyan); font-family: var(--mono); }
+  footer { text-align: center; color: #446482; font-size: 0.7rem; font-family: var(--mono); }
+</style>
+</head>
+<body>
+
+<div class="wrapper">
+  <div class="header">
+    <div>
+      <div class="name-row">
+        <h1 class="user-name">إياد أشرف فتيني</h1>
+        <span class="id-tag">ID: 2543469</span>
+      </div>
+      <div class="sub-title">جامعة الملك عبدالعزيز | كلية الاتصال والإعلام</div>
+      <div class="sub-desc">تخصص الإنتاج المرئي والمسموع</div>
+    </div>
+    <div class="logo-box">
+      <svg viewBox="0 0 24 24"><path d="M18 4l2 4h-3l-2-4h-2l2 4h-3l-2-4H8l2 4H7L5 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V4h-4z"/></svg>
+    </div>
+  </div>
+
+  <div class="chips">
+    <a href="#" class="chip active">1. السيرة الذاتية</a>
+    <a href="#" class="chip">2. التخصصات</a>
+    <a href="#" class="chip">3. المشاريع</a>
+    <a href="#" class="chip">4. كواليس العمل</a>
+    <a href="#" class="chip">5. التواصل</a>
+  </div>
+
+  <div class="card">
+    <div class="tag">PROFILE // VISION</div>
+    <div class="card-title">نبذة شخصية</div>
+    <div class="role-pill">رؤية إخراجية • سينما وإنتاج</div>
+    <div class="inner-box">
+      طالب بجامعة الملك عبدالعزيز بتخصص الإنتاج المرئي والمسموع. مهتم بالسينما بشكل عميق ولي نظرة وتوجه إخراجي، مع شغف واستعداد تام للتجربة في مختلف مراحل العمل الفني والتصوير والمونتاج.
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="tag">FOCUS // SKILLS</div>
+    <div class="card-title">المجالات والمهارات</div>
+    <div class="skills">
+      <div class="skill-cell"><b>الإخراج السينمائي</b><span>بناء المشهد والرؤية</span></div>
+      <div class="skill-cell"><b>المونتاج والتحرير</b><span>سرد وبناء القصة</span></div>
+      <div class="skill-cell"><b>تصوير الفيديو</b><span>حركة الكاميرا والتأطير</span></div>
+      <div class="skill-cell"><b>التصوير الفوتوغرافي</b><span>التكوين والضوء</span></div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="tag">BTS // PRODUCTION</div>
+    <div class="card-title">كواليس ومشاريع</div>
+    <div class="media-box">[ كواليس موقع التصوير ]</div>
+    <div class="media-box">[ شاشة المونتاج والبوست ]</div>
+  </div>
+
+  <div class="card">
+    <div class="tag">CONNECT // CONTACT</div>
+    <div class="card-title">التواصل</div>
+    <a href="tel:0543469" class="contact-btn">اتصال / واتساب <span>0543469</span></a>
+    <a href="mailto:eyad.ayf@gmail.com" class="contact-btn">البريد الإلكتروني <span>eyad.ayf@gmail.com</span></a>
+    <a href="https://instagram.com/eaf_y6" target="_blank" class="contact-btn">إنستغرام <span>@eaf_y6</span></a>
+  </div>
+
+  <footer>© 2026 EYAD ASHRAF FATINI • KAU PRODUCTION</footer>
+</div>
+
+</body>
+</html>
