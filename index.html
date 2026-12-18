@@ -243,6 +243,22 @@ body.spot-on .spot-glow{opacity:1}
 .photography .embed-facade{background:linear-gradient(160deg,rgba(100,219,232,.18),#04141E)}
 .photography .embed-facade .play{background:#FF6D04;color:#fff}
 @media(max-width:820px){nav{backdrop-filter:none;background:rgba(8,12,20,.96)}.emoji-pop{backdrop-filter:none}}
+
+/* embed aspect fix: vertical motion 9:16, slides 16:9, sticky nav clearance */
+#about,#skills,#works,#bts,#podcast,#wofood,#reuters,#photography,#contact,.project{scroll-margin-top:112px}
+.embed-grid{grid-template-columns:minmax(0,420px) minmax(0,1fr);align-items:start}
+.embed-grid>div{min-width:0}
+.embed-facade.embed-motion,iframe.embed-motion{display:block;width:min(420px,100%);max-width:420px;aspect-ratio:9/16;height:auto;min-height:0;margin-inline:auto}
+.embed-facade.embed-slides,iframe.embed-slides{display:block;width:100%;aspect-ratio:16/9;height:auto;min-height:0}
+.embed-grid .embed-facade.embed-motion{min-height:0}
+.embed-facade>*{flex:none}
+.embed-facade .play{margin-inline:auto}
+.embed-facade b,.embed-facade small{display:block;width:100%;text-align:center}
+@media(max-width:820px){
+ nav{top:8px;margin:8px 12px 24px;padding:8px 12px;background:#080c14}
+ .embed-grid{grid-template-columns:1fr}
+ .embed-label{padding-inline:18px}
+}
 </style>
 </head>
 <body>
@@ -338,20 +354,20 @@ body.spot-on .spot-glow{opacity:1}
 <article class="project wofood" id="wofood" data-cat="motion slides design">
 <div class="project-top"><div><h3>وفود AI — موشن جرافيك وسلايدات</h3><p>إدارة الحشود والتوجيه الذكي بالذكاء الاصطناعي في الفعاليات والمواسم. فيديو موشن وعرض تقديمي بتصميم بوستر موسم.</p></div><span class="chip">MOTION // SLIDES</span></div>
 <div class="wofood-hero"><div class="wofood-card"><div class="mono">WOFOOD AI // CROWD GUIDANCE</div><h4>وفود</h4><p>رؤية حاسوبية تكشف الكثافة، ومساعد ذكي يوجّهك للمسار الأقل ازدحامًا — قبل ما يصير الازدحام.</p></div></div>
-<div class="embed-grid"><div><div class="embed-label">MOTION // VIDEO</div><button type="button" class="embed-facade" data-embed-src="https://drive.google.com/file/d/1Ufd9V4LKSwLOLfg4SCvdjDXC_gNsHYu3/preview" data-embed-title="وفود موشن جرافيك" aria-label="تشغيل الفيديو: وفود موشن جرافيك"><span class="play" aria-hidden="true">▶</span><b>تشغيل الفيديو</b><small>وفود موشن جرافيك — اضغط للتحميل</small></button></div><div><div class="embed-label">SLIDES // PDF</div><button type="button" class="embed-facade" data-embed-src="https://drive.google.com/file/d/1zQCNhQHhCE_TZ2lKP8n0vF5v-Y31xUHX/preview" data-embed-title="وفود سلايدات" aria-label="فتح العرض: وفود سلايدات"><span class="play" aria-hidden="true">▶</span><b>فتح العرض</b><small>وفود سلايدات — اضغط للتحميل</small></button></div></div>
+<div class="embed-grid"><div><div class="embed-label">MOTION // VIDEO</div><button type="button" class="embed-facade embed-motion" data-embed-src="https://drive.google.com/file/d/1Ufd9V4LKSwLOLfg4SCvdjDXC_gNsHYu3/preview" data-embed-title="وفود موشن جرافيك" aria-label="تشغيل الفيديو: وفود موشن جرافيك"><span class="play" aria-hidden="true">▶</span><b>تشغيل الفيديو</b><small>وفود موشن جرافيك — اضغط للتحميل</small></button></div><div><div class="embed-label">SLIDES // PDF</div><button type="button" class="embed-facade embed-slides" data-embed-src="https://drive.google.com/file/d/1zQCNhQHhCE_TZ2lKP8n0vF5v-Y31xUHX/preview" data-embed-title="وفود سلايدات" aria-label="فتح العرض: وفود سلايدات"><span class="play" aria-hidden="true">▶</span><b>فتح العرض</b><small>وفود سلايدات — اضغط للتحميل</small></button></div></div>
 <div class="actions"><a class="btn" href="https://drive.google.com/file/d/1Ufd9V4LKSwLOLfg4SCvdjDXC_gNsHYu3/view?usp=sharing" target="_blank" rel="noopener">مشاهدة الموشن ↗</a><a class="btn ghost" href="https://drive.google.com/file/d/1zQCNhQHhCE_TZ2lKP8n0vF5v-Y31xUHX/view?usp=sharing" target="_blank" rel="noopener">فتح السلايدات ↗</a></div>
 </article>
 <article class="project reuters" id="reuters" data-cat="motion slides design">
 <div class="project-top"><div><h3>رويترز — موشن جرافيك وسلايدات</h3><p>تدفق الأخبار وحراسة البوابة وصياغة الصورة الذهنية الدولية. فيديو موشن وعرض تقديمي بأسلوب أرشيف صحفي.</p></div><span class="chip">EDITORIAL // ARCHIVE</span></div>
 <div class="reuters-hero"><div class="reuters-in"><div class="mono">REUTERS // NEWS FLOW — EST. 1851</div><h4>من يصوغ<br>صورة <em>العالم؟</em></h4><span class="stamp">حراسة البوابة</span></div></div>
-<div class="embed-grid"><div><div class="embed-label">MOTION // VIDEO</div><button type="button" class="embed-facade" data-embed-src="https://drive.google.com/file/d/1wCBstO3Ohhe42Gtl9uzA2s5faNt5JzS4/preview" data-embed-title="رويترز موشن جرافيك" aria-label="تشغيل الفيديو: رويترز موشن جرافيك"><span class="play" aria-hidden="true">▶</span><b>تشغيل الفيديو</b><small>رويترز موشن جرافيك — اضغط للتحميل</small></button></div><div><div class="embed-label">SLIDES // PDF</div><button type="button" class="embed-facade" data-embed-src="https://drive.google.com/file/d/1_Ky240SO_Akfc34wc1PYVBcvnewoHGoa/preview" data-embed-title="رويترز سلايدات" aria-label="فتح العرض: رويترز سلايدات"><span class="play" aria-hidden="true">▶</span><b>فتح العرض</b><small>رويترز سلايدات — اضغط للتحميل</small></button></div></div>
+<div class="embed-grid"><div><div class="embed-label">MOTION // VIDEO</div><button type="button" class="embed-facade embed-motion" data-embed-src="https://drive.google.com/file/d/1wCBstO3Ohhe42Gtl9uzA2s5faNt5JzS4/preview" data-embed-title="رويترز موشن جرافيك" aria-label="تشغيل الفيديو: رويترز موشن جرافيك"><span class="play" aria-hidden="true">▶</span><b>تشغيل الفيديو</b><small>رويترز موشن جرافيك — اضغط للتحميل</small></button></div><div><div class="embed-label">SLIDES // PDF</div><button type="button" class="embed-facade embed-slides" data-embed-src="https://drive.google.com/file/d/1_Ky240SO_Akfc34wc1PYVBcvnewoHGoa/preview" data-embed-title="رويترز سلايدات" aria-label="فتح العرض: رويترز سلايدات"><span class="play" aria-hidden="true">▶</span><b>فتح العرض</b><small>رويترز سلايدات — اضغط للتحميل</small></button></div></div>
 <div class="actions"><a class="btn" href="https://drive.google.com/file/d/1wCBstO3Ohhe42Gtl9uzA2s5faNt5JzS4/view?usp=sharing" target="_blank" rel="noopener">مشاهدة الموشن ↗</a><a class="btn ghost" href="https://drive.google.com/file/d/1_Ky240SO_Akfc34wc1PYVBcvnewoHGoa/view?usp=sharing" target="_blank" rel="noopener">فتح السلايدات ↗</a></div>
 </article>
 <article class="project photography hud" id="photography" data-cat="photo slides">
 <div class="project-top"><div><h3>تكليف الإضاءة والتصوير — ١٥ لوحة</h3><p>التحكم السينمائي واللغة البصرية: ١٥ لوحة تصويرية بإعداداتها الكاملة وقواعد تكوينها، بواجهة كاميرا HUD.</p></div><span class="chip">PHOTO // 15 PLATES</span></div>
 <div class="hud-hero"><div class="hud-frame"><div class="mono"><span class="rec">● REC</span> &nbsp;BLACKMAGIC CAMERA // MANUAL</div><h4>مثلث التعريض<br>و<em>التكوين البصري</em></h4><div class="hud-settings"><span>f/1.78</span><span>1/8000</span><span>ISO 100</span><span>WB 3720K</span></div></div></div>
 <div class="embed-label">SLIDES // PDF — 14</div>
-<button type="button" class="embed-facade" data-embed-src="https://drive.google.com/file/d/1xRic06gN9mWwvjZptd5iT5rZMtC2xU92/preview" data-embed-title="سلايدات التصوير الفوتوغرافي" aria-label="فتح العرض: سلايدات التصوير الفوتوغرافي"><span class="play" aria-hidden="true">▶</span><b>فتح العرض</b><small>سلايدات التصوير الفوتوغرافي — اضغط للتحميل</small></button>
+<button type="button" class="embed-facade embed-slides" data-embed-src="https://drive.google.com/file/d/1xRic06gN9mWwvjZptd5iT5rZMtC2xU92/preview" data-embed-title="سلايدات التصوير الفوتوغرافي" aria-label="فتح العرض: سلايدات التصوير الفوتوغرافي"><span class="play" aria-hidden="true">▶</span><b>فتح العرض</b><small>سلايدات التصوير الفوتوغرافي — اضغط للتحميل</small></button>
 <div class="actions"><a class="btn" href="https://drive.google.com/file/d/1xRic06gN9mWwvjZptd5iT5rZMtC2xU92/view?usp=sharing" target="_blank" rel="noopener">فتح سلايدات التصوير ↗</a><a class="btn ghost" href="#contact">تواصل معي</a></div>
 </article>
 </section>
@@ -380,7 +396,7 @@ if('IntersectionObserver' in window){
 document.querySelectorAll('.embed-facade').forEach(b=>b.addEventListener('click',()=>{
  const f=document.createElement('iframe');
  f.src=b.dataset.embedSrc;f.title=b.dataset.embedTitle||'';
- f.loading='lazy';f.allow='autoplay; fullscreen';f.allowFullscreen=true;
+ f.className=b.classList.contains('embed-motion')?'embed-motion':(b.classList.contains('embed-slides')?'embed-slides':'');f.loading='lazy';f.allow='autoplay; fullscreen';f.allowFullscreen=true;
  b.replaceWith(f);
 },{once:true}));
 
